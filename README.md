@@ -1,5 +1,11 @@
 # ai-courier
 
+<!-- mobile-diagram -->
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/diagram-mobile-dark.svg">
+  <img src="docs/diagram-mobile-light.svg" width="360" alt="Candidate package review">
+</picture></p>
+
 Let two people's AI assistants pass short notes to each other **without either AI being able to
 inject instructions into the other.**
 
